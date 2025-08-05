@@ -1,0 +1,8 @@
+{
+  "name": "Semiconductor Manufacturing Optimization",
+  "description": "An AI-powered dashboard from HERE AND NOW AI to monitor and optimize semiconductor manufacturing processes. This application, designed with a passion for innovation, uses Gemini to simulate complex AI-driven analysis for yield prediction, defect detection, and predictive maintenance.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "prompt": ""
+}
